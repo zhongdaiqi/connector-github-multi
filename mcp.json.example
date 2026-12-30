@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "connector-github-multi": {
+      "command": "C:\\Users\\Administrator\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
+      "args": [
+        "F:\\zhongdaiqi\\connector-github-multi\\server.py"
+      ],
+      "env": {
+        "GH_MULTI_CONFIG": "F:\\zhongdaiqi\\connector-github-multi\\accounts.json"
+      },
+      "disabled": false
+    }
+  }
+}

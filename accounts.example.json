@@ -1,0 +1,16 @@
+{
+  "_comment": "复制本文件为 accounts.json 并填入真实 token。accounts.json 已被 .gitignore 忽略，不会提交。",
+  "defaultBaseUrl": "https://api.github.com",
+  "accounts": [
+    {
+      "name": "default",
+      "token": "ghp_REPLACE_WITH_YOUR_PERSONAL_ACCESS_TOKEN",
+      "baseUrl": "https://api.github.com"
+    },
+    {
+      "name": "work",
+      "token": "ghp_REPLACE_WITH_SECOND_ACCOUNT_TOKEN",
+      "baseUrl": "https://api.github.com"
+    }
+  ]
+}
